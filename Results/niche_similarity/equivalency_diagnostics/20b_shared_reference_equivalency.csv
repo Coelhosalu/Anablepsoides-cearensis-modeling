@@ -1,0 +1,3 @@
+"test_id","species_1","species_2","environmental_reference","observed_D","requested_replicates","finite_null_replicates","p_D","status","warning","error"
+1,"cearensis","vieirai","shared_original_regional_domain",0.0904554060467989,999,999,0.097,"complete","",""
+4,"cearensis","bahianus","shared_original_regional_domain",0,999,999,0.001,"complete","",""

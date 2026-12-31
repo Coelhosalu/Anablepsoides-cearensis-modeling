@@ -1,0 +1,7 @@
+"threshold_id","period","persistent_km2","percent_of_current_suitable"
+"historical_bootstrap","all_six_projections",6561.03153942027,36.9562845668639
+"historical_bootstrap","2041-2060_all_ssps",6591.70594542702,37.1290641169231
+"historical_bootstrap","2081-2100_all_ssps",9124.60809253295,51.3961274538474
+"selected_model_p10","all_six_projections",30.7283221948902,0.381167128449623
+"selected_model_p10","2041-2060_all_ssps",605.09604894202,7.50586777724545
+"selected_model_p10","2081-2100_all_ssps",30.7283221948902,0.381167128449623

@@ -1,0 +1,40 @@
+Sun Dec 27 17:36:49 GMT-03:00 2026
+MaxEnt version 3.4.3
+Reading file absence
+readGrid: max memory 3191865344, total allocated 236978176, free 57676776, used 179301400, increment 49115384
+Reading samples from presence
+Read samples: max memory 3191865344, total allocated 236978176, free 53482472, used 183495704, increment 4194304
+Adding samples to background in feature space
+Command line used:  autorun -e D:/Documentos/UFRN/LISE/Doutorado/Artigos/Modelagem cearensis/Anablepsoides-cearensis-modeling/Results/model_configuration_sensitivity/configuration\fits_5c1429993984/thin5_min_5_km_003/absence -o D:/Documentos/UFRN/LISE/Doutorado/Artigos/Modelagem cearensis/Anablepsoides-cearensis-modeling/Results/model_configuration_sensitivity/configuration\fits_5c1429993984/thin5_min_5_km_003 -s D:/Documentos/UFRN/LISE/Doutorado/Artigos/Modelagem cearensis/Anablepsoides-cearensis-modeling/Results/model_configuration_sensitivity/configuration\fits_5c1429993984/thin5_min_5_km_003/presence -z noremoveDuplicates noautofeature betamultiplier=0.5 noquadratic nohinge noproduct nothreshold
+Command line to repeat: java density.MaxEnt nowarnings noprefixes "outputdirectory=D:/Documentos/UFRN/LISE/Doutorado/Artigos/Modelagem cearensis/Anablepsoides-cearensis-modeling/Results/model_configuration_sensitivity/configuration\fits_5c1429993984/thin5_min_5_km_003" "samplesfile=D:/Documentos/UFRN/LISE/Doutorado/Artigos/Modelagem cearensis/Anablepsoides-cearensis-modeling/Results/model_configuration_sensitivity/configuration\fits_5c1429993984/thin5_min_5_km_003/presence" "environmentallayers=D:/Documentos/UFRN/LISE/Doutorado/Artigos/Modelagem cearensis/Anablepsoides-cearensis-modeling/Results/model_configuration_sensitivity/configuration\fits_5c1429993984/thin5_min_5_km_003/absence" noremoveduplicates betamultiplier=0.5 noquadratic noproduct nohinge autorun novisible noautofeature
+Species: species
+Layers: wc2.1_30s_bio_15 wc2.1_30s_bio_16 wc2.1_30s_bio_18 wc2.1_30s_bio_4 wc2.1_30s_bio_7
+Layertypes: Continuous Continuous Continuous Continuous Continuous
+outputdirectory: D:/Documentos/UFRN/LISE/Doutorado/Artigos/Modelagem cearensis/Anablepsoides-cearensis-modeling/Results/model_configuration_sensitivity/configuration\fits_5c1429993984/thin5_min_5_km_003
+samplesfile: D:/Documentos/UFRN/LISE/Doutorado/Artigos/Modelagem cearensis/Anablepsoides-cearensis-modeling/Results/model_configuration_sensitivity/configuration\fits_5c1429993984/thin5_min_5_km_003/presence
+environmentallayers: D:/Documentos/UFRN/LISE/Doutorado/Artigos/Modelagem cearensis/Anablepsoides-cearensis-modeling/Results/model_configuration_sensitivity/configuration\fits_5c1429993984/thin5_min_5_km_003/absence
+removeduplicates: false
+betamultiplier: 0.5
+quadratic: false
+product: false
+hinge: false
+autorun: true
+visible: false
+autofeature: false
+
+getSamples: max memory 3191865344, total allocated 236978176, free 53482472, used 183495704, increment 0
+Making features
+makeFeatures: max memory 3191865344, total allocated 236978176, free 53482472, used 183495704, increment 0
+species: 
+Regularization values: linear/quadratic/product: 1.000, categorical: 0.515, threshold: 1.910, hinge: 0.500
+9 samples
+Density: max memory 3191865344, total allocated 236978176, free 53482472, used 183495704, increment 0
+linearPredictor: max memory 3191865344, total allocated 236978176, free 53482472, used 183495704, increment 0
+FeaturedSpace: max memory 3191865344, total allocated 236978176, free 53482472, used 183495704, increment 0
+Sequential: max memory 3191865344, total allocated 236978176, free 53482472, used 183495704, increment 0
+Initial loss: 6.9167150203536085
+120: time = 0,004000 loss = 4,452656
+Resulting gain: 2.4640585244089737
+Projecting...
+Writing file D:\Documentos\UFRN\LISE\Doutorado\Artigos\Modelagem cearensis\Anablepsoides-cearensis-modeling\Results\model_configuration_sensitivity\configuration\fits_5c1429993984\thin5_min_5_km_003\species.csv
+Ending

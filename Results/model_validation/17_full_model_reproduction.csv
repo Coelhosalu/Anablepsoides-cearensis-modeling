@@ -1,0 +1,2 @@
+"original_reported_auc","refit_reported_auc","original_recomputed_auc_pb","refit_recomputed_auc_pb","original_reported_p10","refit_reported_p10","original_p10_enmeval_rule","refit_p10_enmeval_rule","identical_lambda_text","max_abs_prediction_difference","mean_abs_prediction_difference","reproduction_tolerance","reproduction_passed"
+0.9857,0.9857,0.991090909090909,0.991090909090909,0.7345,0.7345,0.734522461891174,0.734522461891174,TRUE,0,0,1e-06,TRUE

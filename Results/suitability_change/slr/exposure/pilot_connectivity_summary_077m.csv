@@ -1,0 +1,7 @@
+"category","area_km2"
+"Valid terrestrial DEM",951.0039061265
+"All low-elevation land <= 0.77 m",0.911006877628977
+"Marine-connected low-elevation land",0.00568836205429211
+"Isolated low-elevation land",0.905318515574684
+"Connected land <= 0 m",0
+"Additional exposure > 0 to 0.77 m",0.00568836205429211

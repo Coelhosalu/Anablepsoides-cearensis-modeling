@@ -1,0 +1,8 @@
+candidate_id,field_status,table_1_site,provenance_note
+E1:-39.652360999999999|-3.0861939999999999,new_cearensis,5,First field survey; UFRN 5910
+E2:-39.059387999999998|-3.5959050000000001,known_site,9,SALVE/ICMBio record; not a new field detection
+E2:-40.120719999999999|-3.0088499999999998,new_cearensis,6,Second field survey; UFRN 5932
+E2:-40.129333000000003|-3.0063330000000001,new_cearensis,10,Field observation attributed to second expedition in Table 1; distinguish from targeted locality
+E2:-38.524000000000001|-3.8830800000000001,new_cearensis,7,Second field survey; UFRN 5933
+E2:-40.096457999999998|-2.915251,collection,8,MZUEL 13222; previously documented collection record
+E2:-40.091323000000003|-2.875035,other,11,Field observation outside targeted survey per manuscript; excluded from four-record evaluation

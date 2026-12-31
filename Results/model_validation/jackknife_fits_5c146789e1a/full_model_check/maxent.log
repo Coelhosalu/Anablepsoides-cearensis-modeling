@@ -1,0 +1,41 @@
+Sun Dec 27 16:44:38 GMT-03:00 2026
+MaxEnt version 3.4.3
+Reading file absence
+readGrid: max memory 3191865344, total allocated 201326592, free 190917120, used 10409472, increment 10409472
+Reading samples from presence
+Read samples: max memory 3191865344, total allocated 201326592, free 182532696, used 18793896, increment 8384424
+Adding samples to background in feature space
+Command line used:  autorun -e D:/Documentos/UFRN/LISE/Doutorado/Artigos/Modelagem cearensis/Anablepsoides-cearensis-modeling/Results/model_validation\jackknife_fits_5c146789e1a/full_model_check/absence -o D:/Documentos/UFRN/LISE/Doutorado/Artigos/Modelagem cearensis/Anablepsoides-cearensis-modeling/Results/model_validation\jackknife_fits_5c146789e1a/full_model_check -s D:/Documentos/UFRN/LISE/Doutorado/Artigos/Modelagem cearensis/Anablepsoides-cearensis-modeling/Results/model_validation\jackknife_fits_5c146789e1a/full_model_check/presence -z noremoveDuplicates noautofeature noquadratic nohinge noproduct nothreshold betamultiplier=0.5
+Command line to repeat: java density.MaxEnt nowarnings noprefixes "outputdirectory=D:/Documentos/UFRN/LISE/Doutorado/Artigos/Modelagem cearensis/Anablepsoides-cearensis-modeling/Results/model_validation\jackknife_fits_5c146789e1a/full_model_check" "samplesfile=D:/Documentos/UFRN/LISE/Doutorado/Artigos/Modelagem cearensis/Anablepsoides-cearensis-modeling/Results/model_validation\jackknife_fits_5c146789e1a/full_model_check/presence" "environmentallayers=D:/Documentos/UFRN/LISE/Doutorado/Artigos/Modelagem cearensis/Anablepsoides-cearensis-modeling/Results/model_validation\jackknife_fits_5c146789e1a/full_model_check/absence" noremoveduplicates betamultiplier=0.5 noquadratic noproduct nohinge autorun novisible noautofeature
+Species: species
+Layers: wc2.1_30s_bio_15 wc2.1_30s_bio_16 wc2.1_30s_bio_18 wc2.1_30s_bio_4 wc2.1_30s_bio_7
+Layertypes: Continuous Continuous Continuous Continuous Continuous
+outputdirectory: D:/Documentos/UFRN/LISE/Doutorado/Artigos/Modelagem cearensis/Anablepsoides-cearensis-modeling/Results/model_validation\jackknife_fits_5c146789e1a/full_model_check
+samplesfile: D:/Documentos/UFRN/LISE/Doutorado/Artigos/Modelagem cearensis/Anablepsoides-cearensis-modeling/Results/model_validation\jackknife_fits_5c146789e1a/full_model_check/presence
+environmentallayers: D:/Documentos/UFRN/LISE/Doutorado/Artigos/Modelagem cearensis/Anablepsoides-cearensis-modeling/Results/model_validation\jackknife_fits_5c146789e1a/full_model_check/absence
+removeduplicates: false
+betamultiplier: 0.5
+quadratic: false
+product: false
+hinge: false
+autorun: true
+visible: false
+autofeature: false
+
+getSamples: max memory 3191865344, total allocated 201326592, free 182532696, used 18793896, increment 0
+Making features
+makeFeatures: max memory 3191865344, total allocated 201326592, free 182452224, used 18874368, increment 80472
+species: 
+Regularization values: linear/quadratic/product: 0.960, categorical: 0.464, threshold: 1.890, hinge: 0.500
+11 samples
+Density: max memory 3191865344, total allocated 201326592, free 181948800, used 19377792, increment 503424
+linearPredictor: max memory 3191865344, total allocated 201326592, free 181948800, used 19377792, increment 0
+FeaturedSpace: max memory 3191865344, total allocated 201326592, free 181948800, used 19377792, increment 0
+Sequential: max memory 3191865344, total allocated 201326592, free 181948800, used 19377792, increment 0
+Initial loss: 6.918695219020472
+140: time = 0,099000 loss = 4,447839
+Resulting gain: 2.470856271494685
+Time since start: 2.488
+Projecting...
+Writing file D:\Documentos\UFRN\LISE\Doutorado\Artigos\Modelagem cearensis\Anablepsoides-cearensis-modeling\Results\model_validation\jackknife_fits_5c146789e1a\full_model_check\species.csv
+Ending

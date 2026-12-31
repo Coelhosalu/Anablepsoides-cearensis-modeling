@@ -1,0 +1,2 @@
+"p10_full_precision","original_binary","valid_masks_match","binary_classes_valid","class_mismatch_cells","recalculated_suitable_cells","expected_suitable_cells","recalculated_suitable_km2","expected_suitable_km2_rounded","area_difference_km2","audit_passed"
+"0.73452246189117432","./Results/suitability_change/binary/binary_current.tif",TRUE,TRUE,0,9446,9446,8061.64013142371,8061.64,0.000131423707898648,TRUE

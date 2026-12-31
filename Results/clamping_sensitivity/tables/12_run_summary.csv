@@ -1,0 +1,2 @@
+"model_origin","model_key","original_current_compatible_mode","original_future_compatible_mode","p10_threshold","prediction_tolerance","valid_cells","domain_km2","current_suitable_km2"
+"original_selected_model_RDS","fc.L_rm.0.5","unclamped","clamped",0.734522461891174,1e-06,761970,646768.356093714,8061.64013142385

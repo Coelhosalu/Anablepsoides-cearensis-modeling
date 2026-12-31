@@ -1,0 +1,2 @@
+"observed_min","observed_max","scale_min","scale_max","novelty_threshold","novelty_rule","novel_percent_denominator"
+-50,82.75,-50,100,0,"MESS < 0","finite environmental domain area (km2)"

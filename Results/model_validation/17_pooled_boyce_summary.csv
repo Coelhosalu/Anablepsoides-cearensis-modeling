@@ -1,0 +1,4 @@
+"method","window_fraction_of_background_range","window_width","primary_default_window","n_held_out_presences","n_input_background_rows","n_pooled_background_predictions","CBI","status"
+"pooled_held_out_cloglog_scores",0.05,0.0496829833252912,FALSE,11,1000,11000,0.324,"computed_exploratory"
+"pooled_held_out_cloglog_scores",0.1,0.0993659666505825,TRUE,11,1000,11000,0.531,"computed_exploratory"
+"pooled_held_out_cloglog_scores",0.2,0.198731933301165,FALSE,11,1000,11000,0.928,"computed_exploratory"

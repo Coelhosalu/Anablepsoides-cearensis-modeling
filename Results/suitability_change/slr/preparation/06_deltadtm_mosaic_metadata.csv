@@ -1,0 +1,2 @@
+"tile_count","nrow","ncol","resolution_x_degrees","resolution_y_degrees","xmin","xmax","ymin","ymax","crs","source_doi"
+14,14400,32400,0.000277777777777778,0.000277777777777778,-45.0001388888889,-36.0001388888889,-5.99986111111111,-1.99986111111111,"+proj=longlat +datum=WGS84 +no_defs","10.17887/WUR01-GX7S1B"

@@ -1,0 +1,2 @@
+"status","models","current_binary_reproduced","common_domain_cells","common_domain_km2","common_percent_of_focal_domain","all_candidate_configurations_match_design","all_archived_selections_match_rule","primary_comparison","primary_binary_rule","area_interpretation","terra_version"
+"complete",4,TRUE,761297,646200.502299645,99.9122013639362,TRUE,TRUE,"cluster_3 vs species_specific on four-model common domain","prediction > model-specific threshold","Descriptive difference in predictions; not temporal change or model superiority","1.8.70"

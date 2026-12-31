@@ -1,0 +1,3 @@
+"metric","raw_km2","reference_mask_clipped_km2","area_crs","interpretation"
+"current_catchment_envelope",18093.3846322984,17754.6310288048,5880,"Complementary spatial envelope, not EOO or AOH"
+"model_suitable_patch_envelope",10037.4119538394,9891.91120290583,5880,"Complementary spatial envelope, not EOO or AOH"

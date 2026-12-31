@@ -1,0 +1,2 @@
+"scenario","category","raster_km2","polygon_km2","area_difference_percent","suitable_cells","p10_threshold"
+"current","current_suitability",8061.64013142385,8061.63642266228,4.60050499721122e-05,9446,"0.73452246189117432"

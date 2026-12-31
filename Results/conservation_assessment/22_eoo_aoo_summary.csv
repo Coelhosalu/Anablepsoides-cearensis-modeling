@@ -1,0 +1,2 @@
+"dataset","records","mcp_km2","eoo_km2","eoo_adjusted_to_aoo","aoo_km2","aoo_occupied_cells","aoo_fixed_origin_km2","aoo_max_grid_shift_km2","aoo_origin_x_m","aoo_origin_y_m","tested_grid_origins","geometrically_intersected_catchments","occupied_catchments","hydrological_corrections"
+"all_input_occurrences",11,3221.48328051876,3221.48328051876,FALSE,44,11,44,44,0,0,576,8,7,1

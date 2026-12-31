@@ -1,0 +1,3 @@
+"expedition","guide_model","training_records","training_cells","training_min","training_p10_empirical","training_median","training_max","documented_guidance_threshold","p10_definition","guidance_provenance"
+1,"pred.01",17,17,0.259319096803665,0.390896910429001,0.767988681793213,0.993289530277252,,"quantile type 7; score >= threshold; retrospective only","archived_earlier_data_stage_not_yet_verified"
+2,"pred.02",18,18,0.342676550149918,0.536533433198929,0.8428955078125,0.991690814495087,,"quantile type 7; score >= threshold; retrospective only","archived_earlier_data_stage_not_yet_verified"

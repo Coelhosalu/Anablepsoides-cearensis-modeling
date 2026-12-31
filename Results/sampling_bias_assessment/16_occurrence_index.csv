@@ -1,0 +1,12 @@
+"record_id","source_row","long","lat","cell","valid_environment","status","drainage"
+"OCC01",1,-38.794167,-3.600833,239782,TRUE,"retained",NA
+"OCC02",2,-38.842778,-3.556389,230932,TRUE,"retained",NA
+"OCC03",3,-39.059388,-3.595905,238276,TRUE,"retained",NA
+"OCC04",4,-39.535806,-3.117722,154201,TRUE,"retained",NA
+"OCC05",5,-39.532278,-3.193278,167468,TRUE,"retained",NA
+"OCC06",6,-39.652361,-3.086194,148291,TRUE,"retained",NA
+"OCC07",7,-40.12072,-3.00885,134969,TRUE,"retained",NA
+"OCC08",8,-40.096458,-2.915251,117284,TRUE,"retained",NA
+"OCC09",9,-40.091323,-2.875035,111389,TRUE,"retained",NA
+"OCC10",10,-38.38524,-3.88308,288473,TRUE,"retained",NA
+"OCC11",11,-40.11999893,-2.885560036,112859,TRUE,"retained",NA

@@ -1,0 +1,2 @@
+"seed","PCA_background_cells","R","replicates","ecospat_version","terra_version","pc1_pc2_variance_percent","completed_tests","expected_tests","run_status","note"
+20261229,30000,100,999,"4.1.2","1.8.70",70.9518132510419,7,9,"review_failed_tests","Small occurrence samples; ecological niche similarity, not phylogenetic conservatism"

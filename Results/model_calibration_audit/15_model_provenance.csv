@@ -1,0 +1,2 @@
+"evaluation_source","algorithm","partition_method","calibration_doClamp","session_csv_match","verified_ENMeval_occurrences","verified_ENMeval_background","validation_group_sizes","original_projection_id","selected_configuration_has_finite_aicc","selected_configuration_is_min_aicc","opt_current_csv_matches_config","selected_model_lambdas_match_ENMeval"
+"Results/future/current/current_mapi.nemo.csv",NA,NA,NA,NA,NA,NA,NA,"fc.L_rm.0.5",TRUE,TRUE,TRUE,NA

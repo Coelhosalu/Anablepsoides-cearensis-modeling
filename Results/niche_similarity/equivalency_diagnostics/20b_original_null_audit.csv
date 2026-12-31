@@ -1,0 +1,4 @@
+"test_id","species_1","species_2","observed_D","n_requested","n_finite","n_undefined","undefined_percent","finite_lower_tail_count","diagnostic_lower_bound","diagnostic_upper_bound","original_p_D","original_status"
+1,"cearensis","vieirai",0.260996499966526,999,999,0,0,856,0.857,0.857,0.857,"complete"
+4,"cearensis","bahianus",0,999,959,40,4.004004004004,38,0.039,0.079,NA,"invalid_or_incomplete_null"
+7,"vieirai","bahianus",0,999,985,14,1.4014014014014,940,0.941,0.955,NA,"invalid_or_incomplete_null"

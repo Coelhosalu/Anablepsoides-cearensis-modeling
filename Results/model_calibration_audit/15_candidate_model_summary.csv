@@ -1,0 +1,6 @@
+"feature_class","expected_configurations","result_rows","expected_configurations_with_results","expected_configurations_missing","unexpected_configurations","finite_AICc","nonfinite_AICc","invalid_AICc_n_le_k_plus_1","fitted_model_objects_present","minimum_AICc_models"
+"ALL",32,32,32,0,0,20,12,0,NA,1
+"L",8,8,8,0,0,8,0,0,NA,1
+"LQ",8,8,8,0,0,8,0,0,NA,0
+"H",8,8,8,0,0,0,8,0,NA,0
+"LQH",8,8,8,0,0,4,4,0,NA,0

@@ -1,0 +1,2286 @@
+{
+ "type": "FeatureCollection",
+ "name": "DeltaDTM_v1_1_MSL_NE_Brasil_index_from_official_guide",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "N01W051",
+    "filename": "DeltaDTM_v1_1_N01W051_GOCO06s_MDT.tif",
+    "lat_min": 1,
+    "lat_max": 2,
+    "lon_min": -51,
+    "lon_max": -50,
+    "guide_page": 18,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_N01W051_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -51,
+       1
+      ],
+      [
+       -50,
+       1
+      ],
+      [
+       -50,
+       2
+      ],
+      [
+       -51,
+       2
+      ],
+      [
+       -51,
+       1
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "N01W050",
+    "filename": "DeltaDTM_v1_1_N01W050_GOCO06s_MDT.tif",
+    "lat_min": 1,
+    "lat_max": 2,
+    "lon_min": -50,
+    "lon_max": -49,
+    "guide_page": 18,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_N01W050_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -50,
+       1
+      ],
+      [
+       -49,
+       1
+      ],
+      [
+       -49,
+       2
+      ],
+      [
+       -50,
+       2
+      ],
+      [
+       -50,
+       1
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "N00W051",
+    "filename": "DeltaDTM_v1_1_N00W051_GOCO06s_MDT.tif",
+    "lat_min": 0,
+    "lat_max": 1,
+    "lon_min": -51,
+    "lon_max": -50,
+    "guide_page": 18,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_N00W051_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -51,
+       0
+      ],
+      [
+       -50,
+       0
+      ],
+      [
+       -50,
+       1
+      ],
+      [
+       -51,
+       1
+      ],
+      [
+       -51,
+       0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "N00W050",
+    "filename": "DeltaDTM_v1_1_N00W050_GOCO06s_MDT.tif",
+    "lat_min": 0,
+    "lat_max": 1,
+    "lon_min": -50,
+    "lon_max": -49,
+    "guide_page": 18,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_N00W050_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -50,
+       0
+      ],
+      [
+       -49,
+       0
+      ],
+      [
+       -49,
+       1
+      ],
+      [
+       -50,
+       1
+      ],
+      [
+       -50,
+       0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S01W051",
+    "filename": "DeltaDTM_v1_1_S01W051_GOCO06s_MDT.tif",
+    "lat_min": -1,
+    "lat_max": 0,
+    "lon_min": -51,
+    "lon_max": -50,
+    "guide_page": 17,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S01W051_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -51,
+       -1
+      ],
+      [
+       -50,
+       -1
+      ],
+      [
+       -50,
+       0
+      ],
+      [
+       -51,
+       0
+      ],
+      [
+       -51,
+       -1
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S01W050",
+    "filename": "DeltaDTM_v1_1_S01W050_GOCO06s_MDT.tif",
+    "lat_min": -1,
+    "lat_max": 0,
+    "lon_min": -50,
+    "lon_max": -49,
+    "guide_page": 17,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S01W050_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -50,
+       -1
+      ],
+      [
+       -49,
+       -1
+      ],
+      [
+       -49,
+       0
+      ],
+      [
+       -50,
+       0
+      ],
+      [
+       -50,
+       -1
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S01W049",
+    "filename": "DeltaDTM_v1_1_S01W049_GOCO06s_MDT.tif",
+    "lat_min": -1,
+    "lat_max": 0,
+    "lon_min": -49,
+    "lon_max": -48,
+    "guide_page": 17,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S01W049_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -49,
+       -1
+      ],
+      [
+       -48,
+       -1
+      ],
+      [
+       -48,
+       0
+      ],
+      [
+       -49,
+       0
+      ],
+      [
+       -49,
+       -1
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S01W048",
+    "filename": "DeltaDTM_v1_1_S01W048_GOCO06s_MDT.tif",
+    "lat_min": -1,
+    "lat_max": 0,
+    "lon_min": -48,
+    "lon_max": -47,
+    "guide_page": 17,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S01W048_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -48,
+       -1
+      ],
+      [
+       -47,
+       -1
+      ],
+      [
+       -47,
+       0
+      ],
+      [
+       -48,
+       0
+      ],
+      [
+       -48,
+       -1
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S01W047",
+    "filename": "DeltaDTM_v1_1_S01W047_GOCO06s_MDT.tif",
+    "lat_min": -1,
+    "lat_max": 0,
+    "lon_min": -47,
+    "lon_max": -46,
+    "guide_page": 17,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S01W047_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -47,
+       -1
+      ],
+      [
+       -46,
+       -1
+      ],
+      [
+       -46,
+       0
+      ],
+      [
+       -47,
+       0
+      ],
+      [
+       -47,
+       -1
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S02W051",
+    "filename": "DeltaDTM_v1_1_S02W051_GOCO06s_MDT.tif",
+    "lat_min": -2,
+    "lat_max": -1,
+    "lon_min": -51,
+    "lon_max": -50,
+    "guide_page": 16,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S02W051_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -51,
+       -2
+      ],
+      [
+       -50,
+       -2
+      ],
+      [
+       -50,
+       -1
+      ],
+      [
+       -51,
+       -1
+      ],
+      [
+       -51,
+       -2
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S02W050",
+    "filename": "DeltaDTM_v1_1_S02W050_GOCO06s_MDT.tif",
+    "lat_min": -2,
+    "lat_max": -1,
+    "lon_min": -50,
+    "lon_max": -49,
+    "guide_page": 16,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S02W050_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -50,
+       -2
+      ],
+      [
+       -49,
+       -2
+      ],
+      [
+       -49,
+       -1
+      ],
+      [
+       -50,
+       -1
+      ],
+      [
+       -50,
+       -2
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S02W049",
+    "filename": "DeltaDTM_v1_1_S02W049_GOCO06s_MDT.tif",
+    "lat_min": -2,
+    "lat_max": -1,
+    "lon_min": -49,
+    "lon_max": -48,
+    "guide_page": 16,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S02W049_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -49,
+       -2
+      ],
+      [
+       -48,
+       -2
+      ],
+      [
+       -48,
+       -1
+      ],
+      [
+       -49,
+       -1
+      ],
+      [
+       -49,
+       -2
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S02W048",
+    "filename": "DeltaDTM_v1_1_S02W048_GOCO06s_MDT.tif",
+    "lat_min": -2,
+    "lat_max": -1,
+    "lon_min": -48,
+    "lon_max": -47,
+    "guide_page": 16,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S02W048_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -48,
+       -2
+      ],
+      [
+       -47,
+       -2
+      ],
+      [
+       -47,
+       -1
+      ],
+      [
+       -48,
+       -1
+      ],
+      [
+       -48,
+       -2
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S02W047",
+    "filename": "DeltaDTM_v1_1_S02W047_GOCO06s_MDT.tif",
+    "lat_min": -2,
+    "lat_max": -1,
+    "lon_min": -47,
+    "lon_max": -46,
+    "guide_page": 16,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S02W047_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -47,
+       -2
+      ],
+      [
+       -46,
+       -2
+      ],
+      [
+       -46,
+       -1
+      ],
+      [
+       -47,
+       -1
+      ],
+      [
+       -47,
+       -2
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S02W046",
+    "filename": "DeltaDTM_v1_1_S02W046_GOCO06s_MDT.tif",
+    "lat_min": -2,
+    "lat_max": -1,
+    "lon_min": -46,
+    "lon_max": -45,
+    "guide_page": 16,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S02W046_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -46,
+       -2
+      ],
+      [
+       -45,
+       -2
+      ],
+      [
+       -45,
+       -1
+      ],
+      [
+       -46,
+       -1
+      ],
+      [
+       -46,
+       -2
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S02W045",
+    "filename": "DeltaDTM_v1_1_S02W045_GOCO06s_MDT.tif",
+    "lat_min": -2,
+    "lat_max": -1,
+    "lon_min": -45,
+    "lon_max": -44,
+    "guide_page": 16,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S02W045_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -45,
+       -2
+      ],
+      [
+       -44,
+       -2
+      ],
+      [
+       -44,
+       -1
+      ],
+      [
+       -45,
+       -1
+      ],
+      [
+       -45,
+       -2
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S03W051",
+    "filename": "DeltaDTM_v1_1_S03W051_GOCO06s_MDT.tif",
+    "lat_min": -3,
+    "lat_max": -2,
+    "lon_min": -51,
+    "lon_max": -50,
+    "guide_page": 15,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S03W051_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -51,
+       -3
+      ],
+      [
+       -50,
+       -3
+      ],
+      [
+       -50,
+       -2
+      ],
+      [
+       -51,
+       -2
+      ],
+      [
+       -51,
+       -3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S03W050",
+    "filename": "DeltaDTM_v1_1_S03W050_GOCO06s_MDT.tif",
+    "lat_min": -3,
+    "lat_max": -2,
+    "lon_min": -50,
+    "lon_max": -49,
+    "guide_page": 15,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S03W050_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -50,
+       -3
+      ],
+      [
+       -49,
+       -3
+      ],
+      [
+       -49,
+       -2
+      ],
+      [
+       -50,
+       -2
+      ],
+      [
+       -50,
+       -3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S03W049",
+    "filename": "DeltaDTM_v1_1_S03W049_GOCO06s_MDT.tif",
+    "lat_min": -3,
+    "lat_max": -2,
+    "lon_min": -49,
+    "lon_max": -48,
+    "guide_page": 16,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S03W049_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -49,
+       -3
+      ],
+      [
+       -48,
+       -3
+      ],
+      [
+       -48,
+       -2
+      ],
+      [
+       -49,
+       -2
+      ],
+      [
+       -49,
+       -3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S03W048",
+    "filename": "DeltaDTM_v1_1_S03W048_GOCO06s_MDT.tif",
+    "lat_min": -3,
+    "lat_max": -2,
+    "lon_min": -48,
+    "lon_max": -47,
+    "guide_page": 16,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S03W048_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -48,
+       -3
+      ],
+      [
+       -47,
+       -3
+      ],
+      [
+       -47,
+       -2
+      ],
+      [
+       -48,
+       -2
+      ],
+      [
+       -48,
+       -3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S03W046",
+    "filename": "DeltaDTM_v1_1_S03W046_GOCO06s_MDT.tif",
+    "lat_min": -3,
+    "lat_max": -2,
+    "lon_min": -46,
+    "lon_max": -45,
+    "guide_page": 16,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S03W046_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -46,
+       -3
+      ],
+      [
+       -45,
+       -3
+      ],
+      [
+       -45,
+       -2
+      ],
+      [
+       -46,
+       -2
+      ],
+      [
+       -46,
+       -3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S03W045",
+    "filename": "DeltaDTM_v1_1_S03W045_GOCO06s_MDT.tif",
+    "lat_min": -3,
+    "lat_max": -2,
+    "lon_min": -45,
+    "lon_max": -44,
+    "guide_page": 16,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S03W045_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -45,
+       -3
+      ],
+      [
+       -44,
+       -3
+      ],
+      [
+       -44,
+       -2
+      ],
+      [
+       -45,
+       -2
+      ],
+      [
+       -45,
+       -3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S03W044",
+    "filename": "DeltaDTM_v1_1_S03W044_GOCO06s_MDT.tif",
+    "lat_min": -3,
+    "lat_max": -2,
+    "lon_min": -44,
+    "lon_max": -43,
+    "guide_page": 16,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S03W044_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -44,
+       -3
+      ],
+      [
+       -43,
+       -3
+      ],
+      [
+       -43,
+       -2
+      ],
+      [
+       -44,
+       -2
+      ],
+      [
+       -44,
+       -3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S03W043",
+    "filename": "DeltaDTM_v1_1_S03W043_GOCO06s_MDT.tif",
+    "lat_min": -3,
+    "lat_max": -2,
+    "lon_min": -43,
+    "lon_max": -42,
+    "guide_page": 16,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S03W043_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -43,
+       -3
+      ],
+      [
+       -42,
+       -3
+      ],
+      [
+       -42,
+       -2
+      ],
+      [
+       -43,
+       -2
+      ],
+      [
+       -43,
+       -3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S03W042",
+    "filename": "DeltaDTM_v1_1_S03W042_GOCO06s_MDT.tif",
+    "lat_min": -3,
+    "lat_max": -2,
+    "lon_min": -42,
+    "lon_max": -41,
+    "guide_page": 16,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S03W042_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -42,
+       -3
+      ],
+      [
+       -41,
+       -3
+      ],
+      [
+       -41,
+       -2
+      ],
+      [
+       -42,
+       -2
+      ],
+      [
+       -42,
+       -3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S03W041",
+    "filename": "DeltaDTM_v1_1_S03W041_GOCO06s_MDT.tif",
+    "lat_min": -3,
+    "lat_max": -2,
+    "lon_min": -41,
+    "lon_max": -40,
+    "guide_page": 16,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S03W041_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -41,
+       -3
+      ],
+      [
+       -40,
+       -3
+      ],
+      [
+       -40,
+       -2
+      ],
+      [
+       -41,
+       -2
+      ],
+      [
+       -41,
+       -3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S03W040",
+    "filename": "DeltaDTM_v1_1_S03W040_GOCO06s_MDT.tif",
+    "lat_min": -3,
+    "lat_max": -2,
+    "lon_min": -40,
+    "lon_max": -39,
+    "guide_page": 16,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S03W040_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -40,
+       -3
+      ],
+      [
+       -39,
+       -3
+      ],
+      [
+       -39,
+       -2
+      ],
+      [
+       -40,
+       -2
+      ],
+      [
+       -40,
+       -3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S04W051",
+    "filename": "DeltaDTM_v1_1_S04W051_GOCO06s_MDT.tif",
+    "lat_min": -4,
+    "lat_max": -3,
+    "lon_min": -51,
+    "lon_max": -50,
+    "guide_page": 15,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S04W051_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -51,
+       -4
+      ],
+      [
+       -50,
+       -4
+      ],
+      [
+       -50,
+       -3
+      ],
+      [
+       -51,
+       -3
+      ],
+      [
+       -51,
+       -4
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S04W050",
+    "filename": "DeltaDTM_v1_1_S04W050_GOCO06s_MDT.tif",
+    "lat_min": -4,
+    "lat_max": -3,
+    "lon_min": -50,
+    "lon_max": -49,
+    "guide_page": 15,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S04W050_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -50,
+       -4
+      ],
+      [
+       -49,
+       -4
+      ],
+      [
+       -49,
+       -3
+      ],
+      [
+       -50,
+       -3
+      ],
+      [
+       -50,
+       -4
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S04W046",
+    "filename": "DeltaDTM_v1_1_S04W046_GOCO06s_MDT.tif",
+    "lat_min": -4,
+    "lat_max": -3,
+    "lon_min": -46,
+    "lon_max": -45,
+    "guide_page": 15,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S04W046_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -46,
+       -4
+      ],
+      [
+       -45,
+       -4
+      ],
+      [
+       -45,
+       -3
+      ],
+      [
+       -46,
+       -3
+      ],
+      [
+       -46,
+       -4
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S04W045",
+    "filename": "DeltaDTM_v1_1_S04W045_GOCO06s_MDT.tif",
+    "lat_min": -4,
+    "lat_max": -3,
+    "lon_min": -45,
+    "lon_max": -44,
+    "guide_page": 15,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S04W045_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -45,
+       -4
+      ],
+      [
+       -44,
+       -4
+      ],
+      [
+       -44,
+       -3
+      ],
+      [
+       -45,
+       -3
+      ],
+      [
+       -45,
+       -4
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S04W044",
+    "filename": "DeltaDTM_v1_1_S04W044_GOCO06s_MDT.tif",
+    "lat_min": -4,
+    "lat_max": -3,
+    "lon_min": -44,
+    "lon_max": -43,
+    "guide_page": 15,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S04W044_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -44,
+       -4
+      ],
+      [
+       -43,
+       -4
+      ],
+      [
+       -43,
+       -3
+      ],
+      [
+       -44,
+       -3
+      ],
+      [
+       -44,
+       -4
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S04W043",
+    "filename": "DeltaDTM_v1_1_S04W043_GOCO06s_MDT.tif",
+    "lat_min": -4,
+    "lat_max": -3,
+    "lon_min": -43,
+    "lon_max": -42,
+    "guide_page": 15,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S04W043_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -43,
+       -4
+      ],
+      [
+       -42,
+       -4
+      ],
+      [
+       -42,
+       -3
+      ],
+      [
+       -43,
+       -3
+      ],
+      [
+       -43,
+       -4
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S04W042",
+    "filename": "DeltaDTM_v1_1_S04W042_GOCO06s_MDT.tif",
+    "lat_min": -4,
+    "lat_max": -3,
+    "lon_min": -42,
+    "lon_max": -41,
+    "guide_page": 15,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S04W042_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -42,
+       -4
+      ],
+      [
+       -41,
+       -4
+      ],
+      [
+       -41,
+       -3
+      ],
+      [
+       -42,
+       -3
+      ],
+      [
+       -42,
+       -4
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S04W041",
+    "filename": "DeltaDTM_v1_1_S04W041_GOCO06s_MDT.tif",
+    "lat_min": -4,
+    "lat_max": -3,
+    "lon_min": -41,
+    "lon_max": -40,
+    "guide_page": 15,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S04W041_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -41,
+       -4
+      ],
+      [
+       -40,
+       -4
+      ],
+      [
+       -40,
+       -3
+      ],
+      [
+       -41,
+       -3
+      ],
+      [
+       -41,
+       -4
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S04W040",
+    "filename": "DeltaDTM_v1_1_S04W040_GOCO06s_MDT.tif",
+    "lat_min": -4,
+    "lat_max": -3,
+    "lon_min": -40,
+    "lon_max": -39,
+    "guide_page": 15,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S04W040_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -40,
+       -4
+      ],
+      [
+       -39,
+       -4
+      ],
+      [
+       -39,
+       -3
+      ],
+      [
+       -40,
+       -3
+      ],
+      [
+       -40,
+       -4
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S04W039",
+    "filename": "DeltaDTM_v1_1_S04W039_GOCO06s_MDT.tif",
+    "lat_min": -4,
+    "lat_max": -3,
+    "lon_min": -39,
+    "lon_max": -38,
+    "guide_page": 15,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S04W039_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -39,
+       -4
+      ],
+      [
+       -38,
+       -4
+      ],
+      [
+       -38,
+       -3
+      ],
+      [
+       -39,
+       -3
+      ],
+      [
+       -39,
+       -4
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S04W033",
+    "filename": "DeltaDTM_v1_1_S04W033_GOCO06s_MDT.tif",
+    "lat_min": -4,
+    "lat_max": -3,
+    "lon_min": -33,
+    "lon_max": -32,
+    "guide_page": 15,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S04W033_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -33,
+       -4
+      ],
+      [
+       -32,
+       -4
+      ],
+      [
+       -32,
+       -3
+      ],
+      [
+       -33,
+       -3
+      ],
+      [
+       -33,
+       -4
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S05W046",
+    "filename": "DeltaDTM_v1_1_S05W046_GOCO06s_MDT.tif",
+    "lat_min": -5,
+    "lat_max": -4,
+    "lon_min": -46,
+    "lon_max": -45,
+    "guide_page": 14,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S05W046_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -46,
+       -5
+      ],
+      [
+       -45,
+       -5
+      ],
+      [
+       -45,
+       -4
+      ],
+      [
+       -46,
+       -4
+      ],
+      [
+       -46,
+       -5
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S05W045",
+    "filename": "DeltaDTM_v1_1_S05W045_GOCO06s_MDT.tif",
+    "lat_min": -5,
+    "lat_max": -4,
+    "lon_min": -45,
+    "lon_max": -44,
+    "guide_page": 14,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S05W045_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -45,
+       -5
+      ],
+      [
+       -44,
+       -5
+      ],
+      [
+       -44,
+       -4
+      ],
+      [
+       -45,
+       -4
+      ],
+      [
+       -45,
+       -5
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S05W039",
+    "filename": "DeltaDTM_v1_1_S05W039_GOCO06s_MDT.tif",
+    "lat_min": -5,
+    "lat_max": -4,
+    "lon_min": -39,
+    "lon_max": -38,
+    "guide_page": 14,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S05W039_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -39,
+       -5
+      ],
+      [
+       -38,
+       -5
+      ],
+      [
+       -38,
+       -4
+      ],
+      [
+       -39,
+       -4
+      ],
+      [
+       -39,
+       -5
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S05W038",
+    "filename": "DeltaDTM_v1_1_S05W038_GOCO06s_MDT.tif",
+    "lat_min": -5,
+    "lat_max": -4,
+    "lon_min": -38,
+    "lon_max": -37,
+    "guide_page": 14,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S05W038_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -38,
+       -5
+      ],
+      [
+       -37,
+       -5
+      ],
+      [
+       -37,
+       -4
+      ],
+      [
+       -38,
+       -4
+      ],
+      [
+       -38,
+       -5
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S05W037",
+    "filename": "DeltaDTM_v1_1_S05W037_GOCO06s_MDT.tif",
+    "lat_min": -5,
+    "lat_max": -4,
+    "lon_min": -37,
+    "lon_max": -36,
+    "guide_page": 14,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S05W037_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -37,
+       -5
+      ],
+      [
+       -36,
+       -5
+      ],
+      [
+       -36,
+       -4
+      ],
+      [
+       -37,
+       -4
+      ],
+      [
+       -37,
+       -5
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S06W038",
+    "filename": "DeltaDTM_v1_1_S06W038_GOCO06s_MDT.tif",
+    "lat_min": -6,
+    "lat_max": -5,
+    "lon_min": -38,
+    "lon_max": -37,
+    "guide_page": 13,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S06W038_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -38,
+       -6
+      ],
+      [
+       -37,
+       -6
+      ],
+      [
+       -37,
+       -5
+      ],
+      [
+       -38,
+       -5
+      ],
+      [
+       -38,
+       -6
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S06W037",
+    "filename": "DeltaDTM_v1_1_S06W037_GOCO06s_MDT.tif",
+    "lat_min": -6,
+    "lat_max": -5,
+    "lon_min": -37,
+    "lon_max": -36,
+    "guide_page": 14,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S06W037_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -37,
+       -6
+      ],
+      [
+       -36,
+       -6
+      ],
+      [
+       -36,
+       -5
+      ],
+      [
+       -37,
+       -5
+      ],
+      [
+       -37,
+       -6
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S06W036",
+    "filename": "DeltaDTM_v1_1_S06W036_GOCO06s_MDT.tif",
+    "lat_min": -6,
+    "lat_max": -5,
+    "lon_min": -36,
+    "lon_max": -35,
+    "guide_page": 14,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S06W036_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -36,
+       -6
+      ],
+      [
+       -35,
+       -6
+      ],
+      [
+       -35,
+       -5
+      ],
+      [
+       -36,
+       -5
+      ],
+      [
+       -36,
+       -6
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S07W036",
+    "filename": "DeltaDTM_v1_1_S07W036_GOCO06s_MDT.tif",
+    "lat_min": -7,
+    "lat_max": -6,
+    "lon_min": -36,
+    "lon_max": -35,
+    "guide_page": 13,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S07W036_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -36,
+       -7
+      ],
+      [
+       -35,
+       -7
+      ],
+      [
+       -35,
+       -6
+      ],
+      [
+       -36,
+       -6
+      ],
+      [
+       -36,
+       -7
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S07W035",
+    "filename": "DeltaDTM_v1_1_S07W035_GOCO06s_MDT.tif",
+    "lat_min": -7,
+    "lat_max": -6,
+    "lon_min": -35,
+    "lon_max": -34,
+    "guide_page": 13,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S07W035_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -35,
+       -7
+      ],
+      [
+       -34,
+       -7
+      ],
+      [
+       -34,
+       -6
+      ],
+      [
+       -35,
+       -6
+      ],
+      [
+       -35,
+       -7
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S08W036",
+    "filename": "DeltaDTM_v1_1_S08W036_GOCO06s_MDT.tif",
+    "lat_min": -8,
+    "lat_max": -7,
+    "lon_min": -36,
+    "lon_max": -35,
+    "guide_page": 12,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S08W036_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -36,
+       -8
+      ],
+      [
+       -35,
+       -8
+      ],
+      [
+       -35,
+       -7
+      ],
+      [
+       -36,
+       -7
+      ],
+      [
+       -36,
+       -8
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S08W035",
+    "filename": "DeltaDTM_v1_1_S08W035_GOCO06s_MDT.tif",
+    "lat_min": -8,
+    "lat_max": -7,
+    "lon_min": -35,
+    "lon_max": -34,
+    "guide_page": 12,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S08W035_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -35,
+       -8
+      ],
+      [
+       -34,
+       -8
+      ],
+      [
+       -34,
+       -7
+      ],
+      [
+       -35,
+       -7
+      ],
+      [
+       -35,
+       -8
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S09W036",
+    "filename": "DeltaDTM_v1_1_S09W036_GOCO06s_MDT.tif",
+    "lat_min": -9,
+    "lat_max": -8,
+    "lon_min": -36,
+    "lon_max": -35,
+    "guide_page": 12,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S09W036_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -36,
+       -9
+      ],
+      [
+       -35,
+       -9
+      ],
+      [
+       -35,
+       -8
+      ],
+      [
+       -36,
+       -8
+      ],
+      [
+       -36,
+       -9
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S09W035",
+    "filename": "DeltaDTM_v1_1_S09W035_GOCO06s_MDT.tif",
+    "lat_min": -9,
+    "lat_max": -8,
+    "lon_min": -35,
+    "lon_max": -34,
+    "guide_page": 12,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S09W035_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -35,
+       -9
+      ],
+      [
+       -34,
+       -9
+      ],
+      [
+       -34,
+       -8
+      ],
+      [
+       -35,
+       -8
+      ],
+      [
+       -35,
+       -9
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S10W038",
+    "filename": "DeltaDTM_v1_1_S10W038_GOCO06s_MDT.tif",
+    "lat_min": -10,
+    "lat_max": -9,
+    "lon_min": -38,
+    "lon_max": -37,
+    "guide_page": 11,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S10W038_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -38,
+       -10
+      ],
+      [
+       -37,
+       -10
+      ],
+      [
+       -37,
+       -9
+      ],
+      [
+       -38,
+       -9
+      ],
+      [
+       -38,
+       -10
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S10W037",
+    "filename": "DeltaDTM_v1_1_S10W037_GOCO06s_MDT.tif",
+    "lat_min": -10,
+    "lat_max": -9,
+    "lon_min": -37,
+    "lon_max": -36,
+    "guide_page": 11,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S10W037_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -37,
+       -10
+      ],
+      [
+       -36,
+       -10
+      ],
+      [
+       -36,
+       -9
+      ],
+      [
+       -37,
+       -9
+      ],
+      [
+       -37,
+       -10
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S10W036",
+    "filename": "DeltaDTM_v1_1_S10W036_GOCO06s_MDT.tif",
+    "lat_min": -10,
+    "lat_max": -9,
+    "lon_min": -36,
+    "lon_max": -35,
+    "guide_page": 11,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S10W036_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -36,
+       -10
+      ],
+      [
+       -35,
+       -10
+      ],
+      [
+       -35,
+       -9
+      ],
+      [
+       -36,
+       -9
+      ],
+      [
+       -36,
+       -10
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S11W038",
+    "filename": "DeltaDTM_v1_1_S11W038_GOCO06s_MDT.tif",
+    "lat_min": -11,
+    "lat_max": -10,
+    "lon_min": -38,
+    "lon_max": -37,
+    "guide_page": 11,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S11W038_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -38,
+       -11
+      ],
+      [
+       -37,
+       -11
+      ],
+      [
+       -37,
+       -10
+      ],
+      [
+       -38,
+       -10
+      ],
+      [
+       -38,
+       -11
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tile": "S11W037",
+    "filename": "DeltaDTM_v1_1_S11W037_GOCO06s_MDT.tif",
+    "lat_min": -11,
+    "lat_max": -10,
+    "lon_min": -37,
+    "lon_max": -36,
+    "guide_page": 11,
+    "url": "https://data.yoda.wur.nl:9443/vault-sea-level-referenced-coastal-elevation/DeltaDTM_v1.1%5B1768908072%5D/original/DeltaDTM_v1.1_MSL_South_America/DeltaDTM_v1_1_S11W037_GOCO06s_MDT.tif"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -37,
+       -11
+      ],
+      [
+       -36,
+       -11
+      ],
+      [
+       -36,
+       -10
+      ],
+      [
+       -37,
+       -10
+      ],
+      [
+       -37,
+       -11
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

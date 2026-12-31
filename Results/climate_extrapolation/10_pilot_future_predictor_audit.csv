@@ -1,0 +1,6 @@
+"order","original_band_position","expected_bio","detected_bio_from_name","layer_name"
+1,15,15,15,"wc2.1_30s_bioc_BCC.CSM2.MR_ssp245_2041.2060_15"
+2,16,16,16,"wc2.1_30s_bioc_BCC.CSM2.MR_ssp245_2041.2060_16"
+3,18,18,18,"wc2.1_30s_bioc_BCC.CSM2.MR_ssp245_2041.2060_18"
+4,4,4,4,"wc2.1_30s_bioc_BCC.CSM2.MR_ssp245_2041.2060_4"
+5,7,7,7,"wc2.1_30s_bioc_BCC.CSM2.MR_ssp245_2041.2060_7"

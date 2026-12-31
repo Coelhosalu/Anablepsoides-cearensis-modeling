@@ -1,0 +1,34 @@
+R version 4.4.2 (2024-10-31 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+
+
+locale:
+[1] LC_COLLATE=Portuguese_Brazil.utf8  LC_CTYPE=Portuguese_Brazil.utf8    LC_MONETARY=Portuguese_Brazil.utf8
+[4] LC_NUMERIC=C                       LC_TIME=Portuguese_Brazil.utf8    
+
+time zone: America/Sao_Paulo
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] dismo_1.3-14  raster_3.6-32 sp_2.2-0     
+
+loaded via a namespace (and not attached):
+ [1] codetools_0.2-20   lattice_0.22-6     e1071_1.7-16       magrittr_2.0.3     iterators_1.0.14  
+ [6] KernSmooth_2.23-24 rJava_1.0-18       ENMeval_2.0.4      classInt_0.4-10    cli_3.6.5         
+[11] foreach_1.5.2      terra_1.8-70       grid_4.4.2         proxy_0.4-27       class_7.3-22      
+[16] compiler_4.4.2     rstudioapi_0.18.0  tools_4.4.2        Rcpp_1.0.13        ecospat_4.1.2     
+[21] rlang_1.2.0       
+
+Future scope: representative
+Run future: TRUE
+Reference P10: 0.734522461891174
+Numerical score tolerance: 1e-06
+Relative matching tolerance: 1e-07
+Future prediction: clamped; current: unclamped; rule: score > model P10
+Present predictor sources: data/worldclim_alt_present/wc2.1_30s_bio_15.tif; data/worldclim_alt_present/wc2.1_30s_bio_16.tif; data/worldclim_alt_present/wc2.1_30s_bio_18.tif; data/worldclim_alt_present/wc2.1_30s_bio_4.tif; data/worldclim_alt_present/wc2.1_30s_bio_7.tif

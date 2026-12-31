@@ -1,0 +1,5 @@
+"round","model","raw_rows","unique_coordinates","expected_coordinates","valid_coordinate_scores","unique_valid_cells","duplicate_valid_cells","n_invalid_scores","input_suitability_range_valid","training_empirical_P10","threshold_used","threshold_full_precision","threshold_origin","strict_omitted_training_coordinates","training_below_threshold","training_ties_at_threshold","binary_rule"
+1,"cluster_1",17,17,17,17,17,0,0,TRUE,0.390896910429001,0.390896910429001,"0.39089691042900088","Empirical P10 of archived training-coordinate raster scores (type 7)",2,2,0,"prediction > threshold"
+2,"cluster_2",18,18,18,18,18,0,0,TRUE,0.536533433198929,0.536533433198929,"0.53653343319892888","Empirical P10 of archived training-coordinate raster scores (type 7)",2,2,0,"prediction > threshold"
+3,"cluster_3",23,22,22,22,22,0,0,TRUE,0.342743879556656,0.342743879556656,"0.34274387955665586","Empirical P10 of archived training-coordinate raster scores (type 7)",3,3,0,"prediction > threshold"
+4,"species_specific",11,11,11,11,11,0,0,TRUE,0.734522461891174,0.734522461891174,"0.73452246189117432","Exact selected MaxEnt model P10 (script 17; script 05)",2,1,1,"prediction > threshold"

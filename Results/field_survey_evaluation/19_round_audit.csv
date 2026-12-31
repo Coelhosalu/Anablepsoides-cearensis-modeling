@@ -1,0 +1,4 @@
+"round","occurrence_file","prediction_file","archived_fc","archived_rm","raw_rows","unique_coordinates","finite_training_scores","unique_training_cells","added_coordinates","previous_coordinates_missing","prospective_test_role"
+1,"./data/occurrences/occ_cebavi_previous.csv","./Results/distribution/1/pred.01.tif","LQ",0.5,17,17,17,17,,,"expedition_1"
+2,"./data/occurrences/occ_cebavi_previous_2.csv","./Results/distribution/2/pred.02.tif","LQH",3,18,18,18,18,1,0,"expedition_2"
+3,"./data/occurrences/occ_anablepsoides_total.csv","./Results/distribution/3/pred.03.tif","LQ",0.5,23,22,22,22,6,2,"none_post_expedition"

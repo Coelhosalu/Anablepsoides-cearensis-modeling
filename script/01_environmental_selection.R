@@ -1,103 +1,69 @@
-# -------------------------------------------------------------------------
-# Pearson correlation analysis and environmental variable selection
-# -------------------------------------------------------------------------
+# =============================================================================
+# 01 | Environmental predictor selection
+# =============================================================================
+# Screen climatic predictors for collinearity within the species-specific
+# calibration region, using Pearson's r and stepwise variance inflation factors.
+# The final five predictors are used in all four MaxEnt modeling rounds (02/03).
+#
+# INPUTS (paths relative to the repository root)
+#   data/worldclim_alt_present/*.tif  WorldClim 2.1, 30 arc-sec; 19 BIO + elevation
+#   data/shapefiles/mapi_nemo.shp      freshwater ecoregion calibration mask
+# OUTPUTS
+#   Results/distribution/Dis-Pearson-Correlationship.csv
+#   Results/distribution/Dis-VIF-Correlationship.csv
+#   Results/distribution/Dis-VIF-collinearity-problem.csv
+#   Results/distribution/Dis-VIF-results.csv
+# REQUIREMENTS: raster, terra, usdm. Run from the repository root.
+# =============================================================================
 
-# Install and load required packages --------------------------------------
-
-if(!require(raster)){install.packages("raster")}
 library(raster)
-
-# Load environmental raster layers ----------------------------------------
-
-
-sta <- stack(list.files(path = "./data/worldclim_alt_present", 
-                        pattern = ".tif$", full.names = TRUE))
-names(sta)
-
-# Load the shapefile defining the study area (freshwater ecoregions)
-mapi.nemo <- raster::shapefile("./data/shapefiles/mapi_nemo.shp")
-plot(mapi.nemo)
-
-# Define the geographic extent of Brazil
-extent_brasil <- extent(-75.05, -33.75, -34.80, 5.25)
-
-# Crop environmental raster layers to the geographic extent of Brazil
-bio_cropped <- crop(sta, extent_brasil)
-
-# Mask and crop environmental layers to the study area
-envs.ne <- raster::mask(bio_cropped, mapi.nemo)
-envs.ne <- raster::crop(envs.ne, mapi.nemo)
-plot(envs.ne[[19]])
-names(envs.ne)
-
-
-# Pearson correlation analysis --------------------------------------------
-cor <- layerStats(envs.ne, 'pearson', na.rm=T)
-
-
-# Export the Pearson correlation matrix
-write.csv(cor$`pearson correlation coefficient`, file = 'Results/distribution/Dis-Pearson-Correlationship.csv', row.names = FALSE)
-
-# Variance Inflation Factor (VIF) analysis ---------------------------------
-
-# Select variables for VIF analysis following inspection of Pearson correlations
-names(envs.ne)
-
-# 14, 15, 16, 18, 19, 3, 4, 7, 9
-#sta.selec <- envs.ne[[c(6,7,8,10,11,13,14,16,18)]]
-sta.selec <- envs.ne[[c(1,4,6,7,8,10,11,13,14,16,19)]]
-
-library(usdm)
 library(terra)
+library(usdm)
 
-# Convert RasterStack to SpatRaster for compatibility with usdm
-sta.selec.terra <- terra::rast(sta.selec)
+output_dir <- "Results/distribution"
+dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)
 
-# Verify raster object class and layer names
-class(sta.selec.terra)
-names(sta.selec.terra)
+# 1. Load predictors and restrict them to the original calibration region ----
+climate_files <- list.files("data/worldclim_alt_present",
+                            pattern = "\\.tif$", full.names = TRUE)
+stopifnot(length(climate_files) > 0L)
+sta <- raster::stack(climate_files)
+stopifnot(raster::nlayers(sta) == 20L)
 
-# Set random seed and perform stepwise VIF selection (threshold = 3)
+mapi.nemo <- raster::shapefile("data/shapefiles/mapi_nemo.shp")
+stopifnot(raster::compareCRS(sta, mapi.nemo))
+extent_brasil <- raster::extent(-75.05, -33.75, -34.80, 5.25)
+bio_cropped <- raster::crop(sta, extent_brasil)
+envs.ne <- raster::crop(raster::mask(bio_cropped, mapi.nemo), mapi.nemo)
+
+# 2. Pairwise Pearson correlations ------------------------------------------
+cor <- raster::layerStats(envs.ne, "pearson", na.rm = TRUE)
+write.csv(cor[["pearson correlation coefficient"]],
+          file.path(output_dir, "Dis-Pearson-Correlationship.csv"),
+          row.names = FALSE)
+
+# 3. Stepwise VIF (threshold = 3) --------------------------------------------
+candidate_positions <- c(1, 4, 6, 7, 8, 10, 11, 13, 14, 16, 19)
+sta.selec <- envs.ne[[candidate_positions]]
 set.seed(1)
-vif <- usdm::vifstep(sta.selec.terra, th =3)
+vif <- usdm::vifstep(terra::rast(sta.selec), th = 3)
+write.csv(vif@corMatrix,
+          file.path(output_dir, "Dis-VIF-Correlationship.csv"), row.names = FALSE)
+write.csv(vif@excluded,
+          file.path(output_dir, "Dis-VIF-collinearity-problem.csv"), row.names = FALSE)
+write.csv(vif@results,
+          file.path(output_dir, "Dis-VIF-results.csv"), row.names = FALSE)
 
-# Extract the correlation matrix and inspect VIF results
-matrix.cor <- vif@corMatrix
-vif
-
-
-# Final predictor positions used in ecological niche modeling: 7, 8, 10, 14, 16
-# BIO19 and elevation were subsequently excluded based on negligible
-# variable importance in preliminary MaxEnt calibrations.
-
-# Pearson correlation coefficients among selected predictors:
-# Variable pair       Pearson's r
-# BIO15 x BIO18       -0.618
-# BIO15 x BIO4        -0.446
-# BIO16 x BIO4        -0.401
-# BIO4  x BIO18        0.380
-# BIO7  x BIO18        0.260
-
-
-final_vars <- c(
-  "wc2.1_30s_bio_4",
-  "wc2.1_30s_bio_7",
-  "wc2.1_30s_bio_15",
-  "wc2.1_30s_bio_16",
-  "wc2.1_30s_bio_18"
-)
-
-# Verify that final predictors passed the VIF filter
+# 4. Document the retained set ------------------------------------------------
+# BIO19 and elevation were excluded due to their negligible contribution in preliminary calibrations. The five retained predictors are used in scripts 02 and 03.
+final_vars <- c("wc2.1_30s_bio_15", "wc2.1_30s_bio_16",
+                "wc2.1_30s_bio_18", "wc2.1_30s_bio_4",
+                "wc2.1_30s_bio_7")
 stopifnot(all(final_vars %in% vif@results$Variables))
+
+final_positions <- match(final_vars, names(envs.ne))
+final_cor <- cor[["pearson correlation coefficient"]][final_positions, final_positions]
+stopifnot(all(is.finite(final_cor)), all(abs(final_cor[upper.tri(final_cor)]) < 0.7))
 envs.final <- envs.ne[[final_vars]]
-names(envs.final)
-plot(envs.final)
 
-# Export VIF correlation matrix
-write.csv(vif@corMatrix, file = 'Results/distribution/Dis-VIF-Correlationship.csv', row.names = FALSE)
-
-# Export variables excluded due to multicollinearity
-write.csv(vif@excluded, file = 'Results/distribution/Dis-VIF-collinearity-problem.csv', row.names = FALSE)
-
-# Export VIF values for retained variables
-write.csv(vif@results, file = 'Results/distribution/Dis-VIF-results.csv', row.names = FALSE)
+message("Final predictors: ", paste(names(envs.final), collapse = ", "))

@@ -1,0 +1,10 @@
+"test_id","test","species_1","species_2","randomized_species","alternative","observed_D","requested_replicates","finite_null_replicates","p_D","status","warning","error","p_D_holm"
+1,"equivalency","cearensis","vieirai","pooled labels","lower",0.260996499966526,999,999,0.857,"complete","","",1
+2,"similarity","cearensis","vieirai","vieirai","higher",0.260996499966526,999,999,0.014,"complete","","",0.07
+3,"similarity","vieirai","cearensis","cearensis","higher",0.260996499966526,999,999,0.006,"complete","","",0.036
+4,"equivalency","cearensis","bahianus","pooled labels","lower",0,999,959,NA,"invalid_or_incomplete_null","","",NA
+5,"similarity","cearensis","bahianus","bahianus","higher",0,999,999,1,"complete","","",1
+6,"similarity","bahianus","cearensis","cearensis","higher",0,999,999,1,"complete","","",1
+7,"equivalency","vieirai","bahianus","pooled labels","lower",0,999,985,NA,"invalid_or_incomplete_null","","",NA
+8,"similarity","vieirai","bahianus","bahianus","higher",0,999,999,1,"complete","","",1
+9,"similarity","bahianus","vieirai","vieirai","higher",0,999,999,1,"complete","","",1

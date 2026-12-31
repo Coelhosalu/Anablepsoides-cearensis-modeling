@@ -1,0 +1,12 @@
+"metric","value"
+"raw_occurrence_records",11
+"complete_coordinate_records",11
+"unique_coordinate_pairs",11
+"unique_cells_within_current_raster_extent",11
+"records_outside_current_raster_extent",0
+"records_inside_extent_without_finite_suitability",0
+"occ_total_rows_in_session",NA
+"occs_rows_in_ENMeval_object",NA
+"bg.ne_rows_in_session",NA
+"bg_rows_in_ENMeval_object",NA
+"occurrence_validation_groups",NA

@@ -1,0 +1,3 @@
+"threshold_id","threshold","threshold_full_precision","binary_rule","origin"
+"historical_bootstrap",0.414,"0.41399999999999998","prediction > threshold","Historical fixed threshold (bootstrap replicate)"
+"selected_model_p10",0.734522461891174,"0.73452246189117432","prediction > threshold","Original projected MaxEnt model; exact training-derived P10"

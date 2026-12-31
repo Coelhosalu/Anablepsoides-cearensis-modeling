@@ -1,0 +1,2 @@
+"occupied_catchments","geometrically_intersected_catchments","hydrological_corrections","input_occurrences","total_catchment_area_km2","reference_mask_within_catchments_km2","climate_evaluated_km2","climatically_suitable_unclipped_km2","climatically_suitable_km2","evaluated_percent_of_catchments","suitable_percent_of_catchments","suitable_percent_of_evaluated","area_crs"
+7,8,1,11,8083.14730769609,8059.52090795137,8037.50632296064,1723.61121415906,1718.34948317126,99.435356266587,21.2584209808375,21.3791369378146,5880

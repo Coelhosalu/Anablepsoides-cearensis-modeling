@@ -1,0 +1,6 @@
+"order","original_position","expected_bio","detected_bio","filename"
+1,7,15,15,"wc2.1_30s_bio_15.tif"
+2,8,16,16,"wc2.1_30s_bio_16.tif"
+3,10,18,18,"wc2.1_30s_bio_18.tif"
+4,14,4,4,"wc2.1_30s_bio_4.tif"
+5,16,7,7,"wc2.1_30s_bio_7.tif"

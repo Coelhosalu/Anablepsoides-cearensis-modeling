@@ -1,0 +1,5 @@
+"round","model","fc","rm","expected_coordinates","candidate_expected","background_requested","occurrence_file","prediction_file","results_file"
+1,"cluster_1","LQ",0.5,17,40,1000,"./data/occurrences/occ_cebavi_previous.csv","./Results/distribution/1/pred.01.tif","./Results/distribution/1/all_results_prev1.csv"
+2,"cluster_2","LQH",3,18,40,1000,"./data/occurrences/occ_cebavi_previous_2.csv","./Results/distribution/2/pred.02.tif","./Results/distribution/2/all_results_prev2.csv"
+3,"cluster_3","LQ",0.5,22,40,1000,"./data/occurrences/occ_anablepsoides_total.csv","./Results/distribution/3/pred.03.tif","./Results/distribution/3/all_results_prev3.csv"
+4,"species_specific","L",0.5,11,32,1000,"./data/occurrences/occ_ce_total.csv","./Results/future/current/current.tif","./Results/future/current/current_mapi.nemo.csv"

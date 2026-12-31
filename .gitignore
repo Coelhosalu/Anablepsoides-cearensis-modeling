@@ -1,0 +1,24 @@
+# R and RStudio temporary files
+.Rproj.user/
+.Rhistory
+.Ruserdata
+.RData
+/script/script10.RData
+
+# Environmental datasets
+/data/worldclim_alt_present/
+/data/cmip6/
+/data/elevation/DeltaDTM_v1.1/tiles/
+/data/coastline/
+
+# External spatial datasets
+/data/shapefiles/Abell.*
+/data/shapefiles/feow_hydrosheds*
+/data/shapefiles/hybas_sa_lev08_v1c.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Large intermediate R workspace
+/Results/future/current/models_predict_2026.RData

@@ -1,0 +1,2 @@
+"original_records","valid_unique_cell_records","duplicates_same_cell","raster_resolution_lon_arcsec","raster_resolution_lat_arcsec","approximate_cell_width_km_at_median_lat","approximate_cell_height_km_at_median_lat","min_pairwise_distance_km","median_nearest_neighbour_km","mean_nearest_neighbour_km","max_nearest_neighbour_km","max_pairwise_distance_km","verified_drainage_count"
+11,11,0,30,30,0.925254165873686,0.926625668612771,3.39283322574618,8.41058168155231,13.2924174382342,55.1702519217761,222.219683393377,NA

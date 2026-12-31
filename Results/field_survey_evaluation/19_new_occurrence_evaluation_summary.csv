@@ -1,0 +1,3 @@
+"expedition","surveyed_visits_reported","candidate_additions","unverified","confirmed_new_records","confirmed_same_earlier_training_cell","confirmed_without_finite_score","evaluable_new_records","evaluable_unique_new_cells","min_suitability","median_suitability","max_suitability","n_meeting_retro_p10","percent_meeting_retro_p10","n_meeting_documented_threshold","evaluation_status"
+1,9,1,1,0,0,0,0,0,,,,,,,"provenance_incomplete"
+2,12,6,6,0,0,0,0,0,,,,,,,"provenance_incomplete"

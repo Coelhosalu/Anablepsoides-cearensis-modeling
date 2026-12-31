@@ -1,0 +1,2 @@
+"training_presences_reported","training_presences_stored","input_background_stored","java_background_reported","original_reported_training_auc","original_reported_p10","feature_class","regularization_multiplier","validation_clamping"
+11,11,1000,1011,0.9857,0.7345,"L",0.5,FALSE
